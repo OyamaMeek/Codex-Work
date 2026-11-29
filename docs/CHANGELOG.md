@@ -3878,6 +3878,6 @@
   - 对域名发起 HTTP 和 HTTPS 请求，Cloudflare 均返回 502。根据用户截图核对 Nginx 的配置告警和错误位置。
   - ARTEX 官方文档列出 8787 为其 Web 默认端口，并说明平台会自主执行渗透测试。结合此前相同域名的部署记录判断此次请求关联 ARTEX。未读取源站监听进程，未修改服务器配置。
 - **涉及文件** `context/2026/11/29/23-27-32/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `9a99402 docs: record UK-Happa nginx request review`。
 
 ---
