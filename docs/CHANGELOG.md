@@ -3890,6 +3890,6 @@
   - 通过 Termius 在 UK-Happa 复查。Docker 将 `127.0.0.1:8787` 映射到 `artex-artex-1`。本机 HTTP 返回 200，页面标题显示 ARTEX 自主渗透测试控制台。
   - `nginx -t` 因站点配置第 9 行报 `invalid URL prefix` 而失败。外部 HTTP 和 HTTPS 复测均返回 200 及 Nginx 默认欢迎页。服务器仅执行只读检查，尚未确认用户所指另一个服务的监听地址。
 - **涉及文件** `context/2026/11/29/23-32-55/对话.md`、`memory/gotchas.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `251bf3b docs: record verified nginx upstream identity`。
 
 ---
