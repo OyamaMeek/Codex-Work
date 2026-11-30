@@ -3917,6 +3917,6 @@
   - `nginx -t` 及重载成功，验证 3080 监听进程实际使用 Node.js 24.22.3。源站和公网认证后页面均返回 200，WebSocket 升级均为 101，公网未认证请求返回 401。系统 Node.js 22.23.5 与原 28473 进程继续运行。
   - 站点配置备份位于目标服务器 `/root/.dsh-proxy-backup.1r9ZbSLI`。本次启动链接显示在 Termius，登录凭据未写入协作记录。
 - **涉及文件** `memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/11/30/13-00-02/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `f8d0d1c docs: record DSH runtime and proxy upgrade`。
 
 ---
