@@ -1,5 +1,12 @@
 # 当前任务计划
 
+## 2026-11-30 升级 SG-GreenCloud 上 DSH 使用的 Node.js
+
+1. 核对目标主机、DSH 入口、系统 Node.js 和现有 Node.js 服务。
+2. 校验并安装 Node.js 24 LTS，使用独立的 DSH 入口为其指定新运行时。
+3. 在本机临时端口运行真实 DSH Web 服务进行验证，保留现有服务的运行环境。
+4. 保留站点代理配置恢复点，将现有 3080 进程切换到 Node.js 24，配置 DSH 信任公网域名及 Nginx 保留 `Host`，验证认证后的 WebSocket。
+
 ## 2026-11-28 UK-Happa 安装 Docker
 
 1. 通过 Termius 确认目标主机、系统版本、现有 Docker 状态和磁盘空间。

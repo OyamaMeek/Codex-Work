@@ -3906,3 +3906,17 @@
 - **Git 提交** `f67701e docs: record DSH upstream diagnosis`。
 
 ---
+
+## [2026-11-30 13:16] 升级 DSH 的 Node.js 并修复公网实时连接
+
+- **需求/问题描述**
+  > 用户要求升级 DSH 的 Node.js，并提供公网 DSH 首页显示「重新连接中」的截图。
+- **实际处理与验证**
+  - 在 SG-GreenCloud 安装经官方 SHA-256 校验的独立 Node.js 24.22.3，配置 `/usr/local/bin/dsh`，将 3080 切换至用该运行时启动的 `dsh-web.service`。该 systemd 服务为本次开机临时单元。
+  - 原代理将 Host 改写为 `127.0.0.1`，公网浏览器来源的 WebSocket 收到 403。备份站点配置并改为转发 `$host`，DSH 仅新增 `dsh.happanetwork.com` 为受信任公网域名，继续监听回环地址。
+  - `nginx -t` 及重载成功，验证 3080 监听进程实际使用 Node.js 24.22.3。源站和公网认证后页面均返回 200，WebSocket 升级均为 101，公网未认证请求返回 401。系统 Node.js 22.23.5 与原 28473 进程继续运行。
+  - 站点配置备份位于目标服务器 `/root/.dsh-proxy-backup.1r9ZbSLI`。本次启动链接显示在 Termius，登录凭据未写入协作记录。
+- **涉及文件** `memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/11/30/13-00-02/对话.md` 和本记录。
+- **Git 提交** 待提交。
+
+---

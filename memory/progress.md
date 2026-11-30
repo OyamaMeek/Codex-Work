@@ -1,5 +1,13 @@
 # 当前任务进度
 
+## 2026-11-30 DSH 运行时升级
+
+- [x] 核对 SG-GreenCloud 的 `zyhsg` 主机、x86_64 架构和现有服务。官方 Node.js 24.22.3 安装包 SHA-256 校验通过。
+- [x] 在 `/opt/node-v24.22.3-linux-x64` 安装独立运行时，并配置 `/usr/local/bin/dsh`；系统 Node.js 仍为 22.23.5。
+- [x] 隔离环境中使用 Node.js 24 运行真实 DSH，认证页面返回 200、WebSocket 返回 101。公网原配置的 WebSocket 带 `Origin` 返回 403，省略时返回 401。
+- [x] 将 3080 切换至使用 Node.js 24.22.3 的临时 systemd 服务 `dsh-web.service`，DSH 信任公网域名，Nginx 保留 Host。Nginx 恢复点位于目标服务器 `/root/.dsh-proxy-backup.1r9ZbSLI`。
+- [x] `nginx -t` 和重载成功，源站和公网认证页面均返回 200、WebSocket 均返回 101。原 28473 进程 PID 34454 和系统 Node.js 22.23.5 保留。启动链接仅显示在 Termius 终端。
+
 ## 2026-11-28 UK-Happa 安装 Docker
 
 - [x] 用户明确 Docker 用于其他服务。Termius 文字回显确认 UK-Happa、Debian 11、amd64、可用空间 16 GB，Docker 与 containerd 未安装。
