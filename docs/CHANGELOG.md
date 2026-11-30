@@ -3955,6 +3955,6 @@
   - 获得授权后部署 `/etc/systemd/system/dsh-web.service`，保留既有 DSH 版本、运行时、工作目录和域名信任参数，启用开机启动并设置 `Restart=always`。
   - `systemd-analyze verify` 通过。对主进程发送 `SIGTERM` 后验证 systemd 自动启动新进程且 `NRestarts=1`。回环地址认证页面及 WebSocket 分别返回 200 和 101，公网匿名页面和 WebSocket 均返回 401。未重启主机，公网登录后的浏览器操作待用户确认。
 - **涉及文件** `context/2026/11/30/15-42-19/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `5d421c7 docs: record persistent DSH recovery`。
 
 ---
