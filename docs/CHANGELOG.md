@@ -3903,6 +3903,6 @@
   - 已安装的 `@deepseek-ai/dsh@0.2.2-rc.5` 声明要求 Node.js `>=24.9.0`，当前版本为 `22.23.5`。已核对 DSH Web 启动参数，尚未确认服务此前是否尝试启动或退出。
   - 本次排查未修改 Nginx 配置、升级 Node.js 或部署 DSH Web 服务。
 - **涉及文件** `context/2026/11/30/12-57-11/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `f67701e docs: record DSH upstream diagnosis`。
 
 ---
