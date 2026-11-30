@@ -3945,3 +3945,16 @@
 - **Git 提交** `9ceebd4 docs: record DSH downgrade reconnect fix`。
 
 ---
+
+## [2026-11-30 15:42] 恢复 DSH 上游并启用自动重启
+
+- **需求/问题描述**
+  > 用户截图显示公网 DSH 再次返回 502，随后明确授权写入 systemd 服务并设置开机启动。
+- **实际处理与验证**
+  - 日志显示临时 DSH 服务于 15:34:02（台北时间）正常退出，日志未记录触发原因，Nginx 随后因 3080 拒绝连接而返回 502。先恢复了原临时服务。
+  - 获得授权后部署 `/etc/systemd/system/dsh-web.service`，保留既有 DSH 版本、运行时、工作目录和域名信任参数，启用开机启动并设置 `Restart=always`。
+  - `systemd-analyze verify` 通过。对主进程发送 `SIGTERM` 后验证 systemd 自动启动新进程且 `NRestarts=1`。回环地址认证页面及 WebSocket 分别返回 200 和 101，公网匿名页面和 WebSocket 均返回 401。未重启主机，公网登录后的浏览器操作待用户确认。
+- **涉及文件** `context/2026/11/30/15-42-19/对话.md` 和本记录。
+- **Git 提交** 待提交。
+
+---
