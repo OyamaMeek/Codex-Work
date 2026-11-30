@@ -3942,6 +3942,6 @@
   - 保留旧版 DSH、Node.js 24.22.3 和原工作目录，通过临时 `dsh-web.service` 重启，补回 `--trusted-host dsh.happanetwork.com` 和公网 URL，继续监听 `127.0.0.1:3080`。
   - 服务为 `active (running)`，`nginx -t` 通过。公网匿名页面和握手均返回 401，回环认证页面返回 200、握手返回 101。自动审批拒绝携带会话 Cookie 做公网认证复测。新登录链接在 Termius 显示，未记录凭据。
 - **涉及文件** `context/2026/11/30/15-17-30/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `9ceebd4 docs: record DSH downgrade reconnect fix`。
 
 ---
