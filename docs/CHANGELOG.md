@@ -3971,3 +3971,15 @@
 - **Git 提交** `8ee72ee docs: record DSH model settings diagnosis`。
 
 ---
+
+## [2026-12-01 22:25] 为 SG-GreenCloud 的 DSH 添加 GLM 供应商
+
+- **需求/问题描述**
+  > 在 SG-GreenCloud 上现有的 DSH 中添加 `glm` 供应商，接入智谱 Anthropic 兼容端点。
+- **实际实现与验证**
+  - 通过 DSH 的配置 API 添加 `glm` 和 `glm-5.4`。供应商持久化到 Web profile，API 密钥由权限为 `0600` 的 DSH 凭据存储管理。
+  - 智谱 `/v1/messages` 实测返回 HTTP 200。现有 Web 服务的模型目录包含 `glm-5.4`，DSH headless 使用同一凭据引用和模型配置返回 `GLM_DSH_OK`。默认模型仍为 `deepseek-official/deepseek-flash`，Web 进程持续运行于 `0.2.1-alpha.1`。
+- **涉及文件** 服务器 DSH Web profile 与凭据存储，`context/2026/12/01/22-25-14/对话.md` 和本记录。
+- **Git 提交** 待提交。
+
+---
