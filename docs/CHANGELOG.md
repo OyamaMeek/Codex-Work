@@ -4004,6 +4004,6 @@
   - 新建 Quantumult X 格式的列表，5 条更新域名使用 `Apple Update` 策略。证书规则注释说明其拦截 OCSP 吊销状态查询。
   - 本地逐行对照旧版配置，核实 6 条域名规则、顺序及策略一致，无重复条目。未在设备上导入和测试拦截。
 - **涉及文件** `HappaConfig/AppleUpdate.list`（本地）、`context/2026/12/02/15-45-13/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `370068c docs: record Apple update rule list`。
 
 ---
