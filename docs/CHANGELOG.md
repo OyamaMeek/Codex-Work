@@ -4031,3 +4031,15 @@
 - **Git 提交** `1f80000 docs: record AppleUpdate list format correction`。
 
 ---
+
+## [2026-12-03 00:24] 精简本地协作规范
+
+- **需求/问题描述**
+  > 在 `AGENTS/AGENTS.md` 加入用户给出的信任寄语，并精简全文。
+- **实际实现与验证**
+  - 寄语原文置于首段。合并重复条款为五个一级主题，将专项工程约定集中到文末。
+  - 正文从 294 行减至 88 行，文件大小从 30,181 字节减至 15,503 字节。寄语唯一性、章节、代表性规则与空白检查通过，根目录 `AGENTS.md` 与 HEAD 一致。
+- **涉及文件** `AGENTS/AGENTS.md`（本地）、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/12/03/00-21-39/对话.md` 和本记录。
+- **Git 提交** 待提交。
+
+---
