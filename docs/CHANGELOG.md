@@ -4016,7 +4016,7 @@
   - 在 INI 定义两条 `DOMAIN,域名,REJECT` 规则，在 CONF 的 `[Rule]` 开头引用，优先于通用分流规则。
   - 前置回归检查因缺少拒绝规则失败。修改后本地模板展开通过，共 82 条规则，两条精确域名规则居首且无重复。Surge CLI 校验提取出的内联规则返回 `OK`，未进行实际流量测试。
 - **涉及文件** `HappaConfig/HappaConfig.ini`、`HappaConfig/HappaConfig.conf`、`tests/check_happa_domain_reject.py`（仅本地）、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/12/02/15-50-06/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `b4e84d6 docs: record HappaConfig Google API rejects`。
 
 ---
 
