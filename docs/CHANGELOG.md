@@ -3992,6 +3992,6 @@
   - 将 Pi 0.87.1 的独立安装目录、启动脚本、命令入口和本地数据目录移入 macOS 废纸篓。本地数据目录包含会话记录、设置和扩展。
   - 验证终端无法解析 `pi`，原安装和数据路径已移除，程序及用户资料可以从废纸篓取回。
 - **涉及文件** `context/2026/12/02/11-19-58/对话.md` 和本记录。
-- **Git 提交** `719a295 docs: record local Pi uninstall`。
+- **Git 提交** `719a295 docs: record local Pi uninstall`、`a5d18fd docs: record removal of local Pi data`。
 
 ---
