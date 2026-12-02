@@ -4016,6 +4016,6 @@
   - 6 个域名按原顺序写为 `DOMAIN,域名`。注释说明如何在规则集引用前单独指定 OCSP 的 `REJECT` 策略。此次修改只涉及本地列表的内容，未接入正式配置。
   - 域名、顺序及字段检查通过。引用本地列表、包含独立 OCSP 规则和 `Apple Update` 策略组的测试配置通过 Surge 原生校验。未测试设备上的实际拦截。
 - **涉及文件** `HappaConfig/AppleUpdate.list`（本地）、`memory/gotchas.md`、`context/2026/12/02/15-45-13/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `1f80000 docs: record AppleUpdate list format correction`。
 
 ---
