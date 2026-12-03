@@ -4052,6 +4052,6 @@
   - 根据截图说明如何用 Mac 和手机分别搜索旧消息，并核对手机导出到电脑、从电脑备份恢复到手机的操作入口。
   - [测试/验证]：核对 Apple App Store、华为和荣耀的支持文档。排查依据为用户截图，未在用户设备上测试迁移或恢复。
 - **涉及文件**：`context/2026/12/03/15-49-55/对话.md`、`docs/CHANGELOG.md`。
-- **Git 提交**：待提交。
+- **Git 提交**：`9fa18ac docs: record Mac WeChat history troubleshooting`。
 
 ---
