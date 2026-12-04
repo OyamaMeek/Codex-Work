@@ -4076,6 +4076,6 @@
   - 在 INI 定义 `AppleUpdate` 策略组与 RULE-SET，在配套 CONF 的通用拦截之前引用。列表中的 6 个域名共用该策略，其中包括 `ocsp.apple.com`。
   - [测试/验证]：线上列表返回 HTTP 200 且与本地一致。前置检查因缺少策略组失败。修改后，83 条规则完整展开，新规则唯一且优先于通用拦截和分流。Google API 拒绝规则的回归检查通过，Surge CLI 校验 AppleUpdate 规则及策略组返回 `OK`。未测试实际客户端流量，线上模板尚未发布。
 - **涉及文件**：`HappaConfig/HappaConfig.ini`（+4/-1）、`HappaConfig/HappaConfig.conf`（+1）、`tests/check_happa_apple_update.py`（以上仅本地），本记录、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/12/04/12-44-12/对话.md`。
-- **Git 提交**：待提交，仅包含本次协作记录和对话归档。
+- **Git 提交**：`bce50f7 docs: record HappaConfig AppleUpdate policy`，已推送至 `origin/main`，仅包含本次协作记录和对话归档。
 
 ---
