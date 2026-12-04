@@ -4088,6 +4088,6 @@
   - 读取公开帖子正文与 Surge 官方手册。在活动配置 261203 加入两个手动候选，China 可选 `国内出口`（上海），JP 可选 `IXP-经上海`（上海 → 日本 IXP）。
   - [测试/验证] 活动配置有效，标准 HTTPS 请求成功，国内出口为上海阿里云，原 IXP 和双跳的公网出口相同，双跳 UDP 探测收到响应。已有 18 个策略组选中项逐项一致。
 - **涉及文件** 本机 Surge 配置和本地恢复点，`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/12/04/17-18-29/对话.md`、本记录。
-- **Git 提交** 待提交，实际哈希通过后续文档提交补记。
+- **Git 提交** `8253c51 docs: record Surge relay verification`。
 
 ---
