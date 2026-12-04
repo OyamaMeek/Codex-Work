@@ -816,3 +816,9 @@
 
 1. 在 INI 的 `[template]` 定义两条精确 `DOMAIN` 规则，策略为 `REJECT`；在 CONF 的 `[Rule]` 开头引用两条规则。
 2. 核对本地模板展开与优先级，用 Surge CLI 校验内联规则语法。
+
+## 2026-12-04 HappaConfig AppleUpdate 策略
+
+1. 使用指定的线上规则集，在 INI 定义 `AppleUpdate` 策略组和规则，按 `REJECT`、`DIRECT` 排列。
+2. 在配套 CONF 中引用新变量，使列表内域名优先于通用规则匹配。
+3. 运行模板回归检查和 Surge CLI 原生配置校验。配置文件和测试保留本地，提交协作记录。
