@@ -4115,3 +4115,12 @@
 - **Git 提交** `b324c0a docs: record Google API rule removal`。
 
 ---
+
+## [2026-12-05 15:16] 打开 UU 远程
+
+- **需求/问题描述** 打开 Mac 上的 UU 远程。
+- **实际操作与验证** 确认 `/Applications/UURemote.app` 已安装，执行 macOS `open`，退出码为 0。
+- **涉及文件** 本记录及 `context/2026/12/05/15-16-28/对话.md`。
+- **Git 提交** 待提交。
+
+---
