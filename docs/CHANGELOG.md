@@ -4112,6 +4112,6 @@
   - 删除本地 INI 的两条定义及 CONF 的两处引用，将规则数量说明更新为 81 条。
   - [测试/验证] 更新既有 Google API 检查，修改前成功检出旧规则，修改后 Google API 与 AppleUpdate 回归通过。81 条规则均可展开，剩余配置逐字节一致，`git diff --check` 通过。线上两个模板仍有对应定义或引用。
 - **涉及文件** `HappaConfig/HappaConfig.ini`、`HappaConfig/HappaConfig.conf`、`tests/check_happa_domain_reject.py`（本地），`memory/plan.md`、`memory/progress.md`、`memory/verify.md`、`context/2026/12/05/14-01-47/对话.md` 和本记录。
-- **Git 提交** 待提交。
+- **Git 提交** `b324c0a docs: record Google API rule removal`。
 
 ---
