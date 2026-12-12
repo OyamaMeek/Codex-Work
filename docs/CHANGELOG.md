@@ -4149,6 +4149,6 @@
 - **实际实现的功能与改动** 合并补拍的第 21 页，整理 170 道同步测试题及 26 道考研真题。按原题保留分值、选项和 6 幅配图，附照片编号及对应题号。
 - **测试/验证** 逐题对照 45 张照片，复核跨页题及易混符号。题号、选项和图像引用检查通过，839 处公式经 KaTeX 解析及 Markdown 渲染。ZIP 完整性及包内 Markdown 字节比对通过。
 - **涉及文件** 本地 `261212/261212.md`、`261212/figures/`、`261212/261212.zip`。协作记录包括本日志、`memory/plan.md`、`memory/progress.md`、`memory/verify.md` 和 `context/2026/12/12/23-40-15/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `a7c829f docs: record 261212 mathematics OCR and verification`。
 
 ---
