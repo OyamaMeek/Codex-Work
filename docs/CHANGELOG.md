@@ -4159,6 +4159,6 @@
 - **实际实现的功能与改动** 沿用现有格式追加一条 /32 规则，保留 no-resolve。规则文件仅在本地更新。
 - **测试/验证** 新规则由 0 条变为 1 条。使用 Python ipaddress 验证匹配范围仅含目标地址，并核对原规则未变。
 - **涉及文件** 本地 `HappaConfig/Hziee.list`、本日志及 `context/2026/12/15/13-59-40/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `e627d02 docs: record local Hziee rule update`。
 
 ---
