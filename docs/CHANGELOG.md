@@ -4169,6 +4169,6 @@
 - **实际实现的功能与改动** Codex 已识别两份相同安装，保留现有文件。
 - **测试/验证** 两处 SKILL.md 和 LICENSE.txt 的文件清单及 Git blob 哈希均与 main 一致。quick_validate.py 缺少 PyYAML，改用 Ruby YAML 核验名称、描述和许可字段，均通过。
 - **涉及文件** 本日志及 `context/2026/12/16/20-58-40/对话.md`。
-- **Git 提交** 待提交
+- **Git 提交** `c27167c docs: verify existing Anthropic frontend-design installation`。
 
 ---
