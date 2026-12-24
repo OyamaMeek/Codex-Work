@@ -4219,6 +4219,6 @@
 - **实际实现的功能与改动** 按原顺序生成一份带月份目录和日期标题的记录，保留消息时间、发言人、引用、系统提示及媒体文字标记。
 - **测试/验证** 三种导出正文一致，逐条回读 14,746 条消息并核对 27 个月份链接、299 个日期标题。原件 SHA-256 未变。
 - **涉及文件** 本地 `261224/261224.md`、`.agent/chat-261224/`，协作记录 `memory/plan.md`、`memory/progress.md`、`memory/verify.md`、本日志和 `context/2026/12/24/14-13-45/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `ef7c71e docs: record 261224 Markdown conversion and verification`。
 
 ---
