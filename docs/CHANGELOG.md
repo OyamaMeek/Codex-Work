@@ -4309,6 +4309,6 @@
 - **实际实现的功能与改动** 在本地 iOS 下载规则后新增一条 DOMAIN 精确匹配，原有六条保持不变。
 - **测试/验证** 目标规则从零条变为一条，七条规则无重复。模板检查通过，83 条规则完整展开。未发布远程列表，当前 Surge 仍命中 Global。
 - **涉及文件** 本地 `HappaConfig/Apple-Direct.list`、本日志和 `context/2026/12/27/21-30-06/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `2e7d813 docs: record Apple Direct Mac download rule`。
 
 ---
