@@ -4279,6 +4279,6 @@
 - **实际实现的功能与改动** 新增两条 RULE-SET 定义，在 CONF 通用拦截之后引用，分别使用 Apple 与 DIRECT。未发布线上模板或重载活动配置。
 - **测试/验证** 两个链接均返回 HTTP 200，与本地列表字节一致。新增检查修改前失败，修改后四项模板检查通过，原 81 条规则和顺序保留。Surge 对独立引用和内联规则语法检查均返回 OK。未执行完整订阅转换或实流量测试。
 - **涉及文件** 本地 `HappaConfig/HappaConfig.ini`、`HappaConfig/HappaConfig.conf`、`tests/check_happa_direct_lists.py`、`.agent/verify-direct-lists/`，协作记录 `memory/plan.md`、`memory/progress.md`、`memory/verify.md`、本日志和 `context/2026/12/27/20-58-40/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `7c6fba6 docs: record HappaConfig direct rule set integration`。
 
 ---
