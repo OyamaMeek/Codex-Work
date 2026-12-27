@@ -849,3 +849,8 @@
 
 1. 对照用户给出的两个远程列表、本地副本和模板，先验证当前缺少规则。
 2. 在 INI 中为 Apple-Direct 使用 Apple 组，为 Happa-Direct 使用 DIRECT。在 CONF 的通用拦截之后、抖音和通用代理规则之前引用两项。仅修改本地模板。
+
+## 2026-12-27 Telegram 独立选节点
+
+1. 在本地 INI 增加 Telegram 手动选择组，首项保留 Global Media，其后直接列出订阅节点。
+2. 保留两个 Telegram 列表的 URL 和现有匹配顺序，仅改变两项的目标策略。
