@@ -4289,6 +4289,6 @@
 - **实际实现的功能与改动** 本地 INI 新增 Telegram 手动选择组，默认跟随 Global Media，提供全部订阅节点。两份 Telegram 规则集的地址和顺序不变，其他服务维持原策略。
 - **测试/验证** 新检查先失败，修改后五项模板检查通过。使用本机 31 个节点的独立配置通过 Surge 语法检查。未发布线上模板、执行完整订阅转换或重载客户端。
 - **涉及文件** 本地 `HappaConfig/HappaConfig.ini`、`tests/check_happa_telegram.py`、`.agent/happa-telegram-check/native.conf`，协作文档 `memory/plan.md`、`memory/progress.md`、`memory/verify.md`、本日志和 `context/2026/12/27/21-02-51/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `6698890 docs: record independent Telegram node selection`。
 
 ---
