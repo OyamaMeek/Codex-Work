@@ -4299,6 +4299,6 @@
 - **实际实现的功能与改动** 在桌面导出 CSV，在本地报告中区分历史流量、当前规则和活动连接。未修改 Surge 配置或清空统计。
 - **测试/验证** 交叉核算 6,868 条记录，逐项核对 172 个 Apple 主机的请求数和字节数，并检查 Telegram 实际出口。
 - **涉及文件** 本地 `~/Desktop/TrafficStatistics.csv` 和 `output/Surge-Mac-20261227.md`，协作文档为本日志和 `context/2026/12/27/21-21-55/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `de87a21 docs: record Surge Mac traffic export and review`。
 
 ---
