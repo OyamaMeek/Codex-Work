@@ -4242,3 +4242,13 @@
 - **Git 提交** `4b5d584 docs: record Siri-Proxy overlap check`。
 
 ---
+
+## [2026-12-27 17:20] 创建 Apple-Direct.list
+
+- **需求/问题描述** 先创建 Apple 域名列表，保持现有配置不变。
+- **实际实现的功能与改动** 在本地创建 6 条 DOMAIN 精确规则，未发布、引用或重载。
+- **测试/验证** 创建前检查因目标文件缺失而失败。创建后逐条核对域名和流量记录，与 Siri-Proxy、Siri-Direct 和 AppleUpdate 无重合。Surge 独立规则集引用检查返回 OK，INI、CONF 和活动 Rule 节的 SHA-256 均未变化。
+- **涉及文件** 本地 `HappaConfig/Apple-Direct.list`、本日志及 `context/2026/12/27/17-20-55/对话.md`。
+- **Git 提交** 待提交。
+
+---
