@@ -4262,3 +4262,13 @@
 - **Git 提交** `10b3c7c docs: record CDN routing and traffic review`。
 
 ---
+
+## [2026-12-27 17:36] 创建 Happa-Drect.list
+
+- **需求/问题描述** 将需直连的域名写入单独的规则集。
+- **实际实现的功能与改动** 将用户确认的三个国内 CDN 域名后缀写入本地列表。未修改 Apple 列表、配置模板或运行中的 Surge 规则，未发布或启用列表。
+- **测试/验证** 文件创建前内容检查因缺少列表失败。创建后通过规则内容、子域边界及 Siri 和 AppleUpdate 例外检查。Surge 独立内联和规则集引用语法检查通过，模板及活动 Rule 节哈希保持不变。
+- **涉及文件** 本地 `HappaConfig/Happa-Drect.list`、本日志及 `context/2026/12/27/17-36-27/对话.md`。
+- **Git 提交** 待提交。
+
+---
