@@ -4319,6 +4319,6 @@
 - **实际实现的功能与改动** 在 Claude 候选末尾引用已有的 JP 组，保留 US 默认项和 All Proxies。
 - **测试/验证** 候选检查修改前失败，修改后通过。已核对 JP 定义唯一、模板可展开，原文件仅增加该候选。线上 INI 尚未包含本次修改，CONF 仍引用 Claude 规则。
 - **涉及文件** 本地 `HappaConfig/HappaConfig.ini`、本日志和 `context/2026/12/28/10-49-44/对话.md`。
-- **Git 提交** 待提交
+- **Git 提交** `dc11858 docs: record Claude JP option`。
 
 ---
