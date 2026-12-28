@@ -568,3 +568,7 @@
 
 - Codex单代理，继续使用systematic-debugging和verification-before-completion；读取CLion与npm原始日志，以本机运行结果诊断。
 - 复用已验证的本地同版本官方包，以CLion的Node 24.13.0/npm 11.6.2/npx验证；中间文件留在已忽略的`.agent/jetbrains-clion/`。
+
+## 2026-12-28 Surge 规则更新
+
+- 单代理使用 diagnosing-bugs、Surge CLI、应用日志与 macOS 连接记录验证外部资源。

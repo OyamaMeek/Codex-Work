@@ -1152,3 +1152,8 @@ INI 后续写入：修改前缺少定义的检查退出 1；新增 template.chao
 
 - 检查组候选中可直接选择节点，原默认出口可用，两个列表均指向 Telegram。比对其余模板内容，使用本机节点和 Surge 进行离线校验。
 - 修改前新检查因缺少 Telegram 组失败。修改后 Telegram、直连列表、AppleUpdate、域名拒绝和 IPv6 五项检查通过。按选择组表达式展开的 31 个节点与本机 All Proxies 一致，独立配置引用本机 Proxy 节后 Surge --check 返回 OK。未做完整订阅转换、重载或实流量切换。
+
+## 2026-12-28 Surge 规则更新
+
+- 更新前确认 10 项超时。完成后检查对应资源的 ready、error、updating、更新时间和规则匹配，并区分主动更新和定时更新。
+- 10 项均有新的下载时间和索引记录，71 项全部就绪且无错误。ChinaMedia 和小米再次更新成功，Telegram、Twitter、Netflix、WhatsApp、小米匹配通过。未观察下一轮定时更新。
