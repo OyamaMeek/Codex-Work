@@ -4389,6 +4389,6 @@
 - **实际实现的功能与改动** 核对 Antigravity 官方支持地区和账号关联地区的查询方式，未更改账号、应用或网络设置。
 - **测试/验证** 本机 agy 1.6.6 独立执行 `agy usage --json` 返回退出码 1。两次查询日志均记录地区资格检查失败，未列明具体地区，未取得用量。
 - **涉及文件** 本日志和 `context/2026/12/30/13-52-33/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `eced582 docs: record Antigravity usage eligibility diagnosis`。
 
 ---
