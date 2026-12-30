@@ -4359,6 +4359,6 @@
 - **实际实现的功能与改动** 根据 Orca 编排文档和 OpenAI 模型规范区分代理分工、命令审批和模型规则。未改动应用配置或启动代理。
 - **测试/验证** 本机 Orca 版本为 1.4.286，核对了 Codex CLI 0.180.0 的审批和沙箱参数。当前 shell 找不到 `orca` 命令，未运行代理联调。
 - **涉及文件** 本日志和 `context/2026/12/30/13-34-07/对话.md`。
-- **Git 提交** 待提交
+- **Git 提交** `fb1adee docs: clarify Orca delegation and model restrictions`。
 
 ---
