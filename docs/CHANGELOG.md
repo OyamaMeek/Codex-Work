@@ -4399,6 +4399,6 @@
 - **实际实现的功能与改动** 区分普通聊天的上下文统计与项目指令，核实 DeepSeek Harness 和 Codex 的指令文件位置。
 - **测试/验证** 查阅本机 Orca 1.4.327 中文界面文本、默认代理和现有文件，核对官方说明。未修改设置或指令文件，未运行会话测试。
 - **涉及文件** 本日志和 `context/2026/12/30/14-27-35/对话.md`。
-- **Git 提交** 待提交
+- **Git 提交** `bb1cefa docs: record Orca project instruction guidance`。
 
 ---
