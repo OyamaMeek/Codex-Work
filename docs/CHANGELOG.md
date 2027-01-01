@@ -4419,6 +4419,6 @@
 - **实际实现的功能与改动** 本地配置仅将两个测试域名发往指定节点，其余直连。未切换 Surge 配置或修改系统代理。
 - **测试/验证** Surge CLI 离线检查返回 OK。curl 以相同请求头建立 HTTP CONNECT 隧道，Apple 测试页与百度首页均通过 TLS 校验并返回 HTTP 200，Apple 正文包含 Success。未在 Surge 中启用配置。
 - **涉及文件** 本地 `Baidu-249-Test.conf`、本日志和 `context/2027/01/01/11-17-09/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `9da98e8 docs: record standalone HTTP proxy connectivity tests`。
 
 ---
