@@ -4402,3 +4402,13 @@
 - **Git 提交** `bb1cefa docs: record Orca project instruction guidance`。
 
 ---
+
+## [2027-01-01 11:14] 核对 Surge 手动添加的 HTTP 节点
+
+- **需求/问题描述** 根据两篇论坛帖子生成指定 IP 的单行节点，保留现有 Surge 配置。
+- **实际实现的功能与改动** 核对 HTTP CONNECT 和请求头分隔语法，按原帖说明精简 User-Agent。
+- **测试/验证** Surge Mac 6.13.1 的 CLI 对独立文件离线检查返回 OK，检查文件已删除。未读取或更改用户配置，未测试代理连通性。
+- **涉及文件** 本日志和 `context/2027/01/01/11-14-57/对话.md`。
+- **Git 提交** 待提交。
+
+---
