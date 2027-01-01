@@ -4429,6 +4429,6 @@
 - **实际实现的功能与改动** 新增并切换至 Baidu-249-Test，使用 Surge CLI 按规则发起两次 HTTPS HEAD 请求，完成后切回 261228。测试配置保留在本机，未启用。
 - **测试/验证** Apple 和百度均命中百度直连-249，分别在 204.42 ms 和 106.26 ms 返回 HTTP 200。独立策略测试 RTT 46 ms，总耗时 94 ms。恢复后原配置验证有效，文件及策略列表校验值、模式和功能开关与测试前一致。
 - **涉及文件** 本机 `Baidu-249-Test.conf`、本地 `.agent/baidu-surge-check/probe.zsh`、本日志和 `context/2027/01/01/11-19-58/对话.md`。
-- **Git 提交** 待提交。
+- **Git 提交** `cb8c208 docs: record live Surge tests and profile restoration`。
 
 ---
